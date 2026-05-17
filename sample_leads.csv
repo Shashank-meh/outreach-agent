@@ -1,0 +1,8 @@
+first_name,last_name,email,linkedin_url,title,company,domain,industry,employees,funding_stage,tech_stack,signal
+Sarah,Chen,sarah@acmesaas.com,https://linkedin.com/in/sarahchen,VP Revenue Operations,Acme SaaS,acmesaas.com,B2B SaaS,120,Series B,"Salesforce|Outreach|ZoomInfo",Raised Series B $20M last month
+Marcus,Williams,,https://linkedin.com/in/marcuswilliams,CFO,ScaleUp Inc,scaleup.io,Sales Tech,250,Series C,"HubSpot|Apollo.io|Gong",
+Priya,Patel,,https://linkedin.com/in/priyapatel,Head of GTM Engineering,LaunchPad AI,launchpadai.com,GTM Software,45,Series A,"Salesforce|Clay|LinkedIn Sales Navigator",Posted about manual prospecting taking 3h daily
+Tom,Bradley,,https://linkedin.com/in/tombradley,Account Executive,GrowthCo,growthco.com,B2B SaaS,80,,"HubSpot|Salesloft",Hiring 5 new SDRs last month
+Alex,Rodriguez,,https://linkedin.com/in/alexrodriguez,CTO,DataFlow Systems,dataflow.io,RevTech,150,Series B,"Salesforce|Segment|dbt|Fivetran",
+Nina,Patel,,https://linkedin.com/in/ninapatel,Director of Sales Operations,CloudBase,cloudbase.io,B2B SaaS,200,Series C,"Salesforce|Outreach|Clearbit",Viewed your LinkedIn profile
+James,Wu,,https://linkedin.com/in/jameswu,VP of Engineering,SignalStack,signalstack.com,GTM Software,60,Series A,"HubSpot|Zapier|Segment",Raised Series A $8M two weeks ago
