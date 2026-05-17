@@ -96,3 +96,4 @@ env/
 *.egg-info
 dist
 build
+sequences_export.csv
